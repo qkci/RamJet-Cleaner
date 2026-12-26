@@ -1,0 +1,9 @@
+# Dependencies and build output
+frontend/node_modules/
+frontend/dist/
+host/target/
+
+# Compiled binaries and local artifacts
+*.exe
+.DS_Store
+*.log

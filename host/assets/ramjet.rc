@@ -1,0 +1,4 @@
+// RAMJet Windows resources: application icon + UAC / DPI manifest.
+// Paths are relative to the crate root (windres runs with cwd = CARGO_MANIFEST_DIR).
+1 ICON "assets/ramjet_icon.ico"
+1 24 "assets/ramjet.manifest"
